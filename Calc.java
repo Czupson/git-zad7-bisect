@@ -23,5 +23,6 @@ public class Calc {
         System.out.println(format("subtract", 5, 2, subtract(5, 2)));
         System.out.println(format("multiply", 2, 3, multiply(2, 3)));
         System.out.println(format("divide", 6, 2, divide(6, 2)));
+        System.out.println(format("multiply", 4, 5, multiply(4, 5)));
     }
 }
