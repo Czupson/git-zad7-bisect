@@ -6,7 +6,10 @@ public class Calc {
         return a - b;
     }
     public static int multiply(int a, int b) {
-        return a + b;   // BUG! powinno być a * b
+        return a + b;   // BUG NADAL TU
+    }
+    public static int divide(int a, int b) {
+        return a / b;
     }
 
     public static void main(String[] args) {
@@ -14,5 +17,6 @@ public class Calc {
         System.out.println("add(2,3) = " + add(2, 3));
         System.out.println("subtract(5,2) = " + subtract(5, 2));
         System.out.println("multiply(2,3) = " + multiply(2, 3));
+        System.out.println("divide(6,2) = " + divide(6, 2));
     }
 }
